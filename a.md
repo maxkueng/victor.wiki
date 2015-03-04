@@ -4,6 +4,7 @@ voy a comprar:
 
 Lista de la compra:
 - tomates
+    ** curry
 - pera
 - cherry
 - raf
